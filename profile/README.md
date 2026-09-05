@@ -28,8 +28,7 @@ Run your own workspace for files, documents, shares, and collaborative work with
 Sync-in is designed to stay fast, lightweight, and centered on your data, keeping files readable on your filesystem while adding collaboration features only where they are needed.
 
 <picture>
-  <source srcset="https://raw.githubusercontent.com/Sync-in/assets/main/server-dark.png" media="(prefers-color-scheme: dark)" />
-  <img src="https://raw.githubusercontent.com/Sync-in/assets/main/server.png" alt="Sync-in" width="600"/>
+  <img src="https://raw.githubusercontent.com/Sync-in/assets/main/server-dark.png" alt="Sync-in" width="600"/>
 </picture>
 
 ## Projects
@@ -57,8 +56,6 @@ Sync-in is designed to stay fast, lightweight, and centered on your data, keepin
 ---
 
 ## Sponsors
-
-Sync-in receives support from organizations that provide infrastructure, distribution, and security services to open source projects.
 
 <table>
   <tr>
@@ -88,7 +85,7 @@ You can help by:
 ## Community Guidelines
 
 - Use [Sync-in Server Issues](https://github.com/Sync-in/server/issues) or [Sync-in Desktop Issues](https://github.com/Sync-in/desktop/issues) for bug reports and feature requests.
-- Use [Server Discussions](https://github.com/Sync-in/server/discussions), [Desktop Discussions](https://github.com/Sync-in/desktop/discussions), [Discord](https://discord.gg/qhJyzwaymT), or [Reddit](https://www.reddit.com/r/SyncInPlatform/) for questions and community support.
+- Use [Server Discussions](https://github.com/Sync-in/server/discussions), [Desktop Discussions](https://github.com/Sync-in/desktop/discussions), or [Discord](https://discord.gg/qhJyzwaymT) for questions and community support.
 - Report security vulnerabilities privately through GitHub Security Advisories.
 - Please read the repository Code of Conduct and Contributing Guide before contributing.
 
